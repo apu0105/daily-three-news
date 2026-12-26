@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>三則 — 每日重大新聞精選 | Daily Three</title>
+  <meta name="description" content="每天三分鐘，精選當日三則最重要的台灣與國際重大新聞。去蕪存菁的繁體中文編輯部早報，支援每日自動更新與離線收藏。">
+  <meta property="og:title" content="三則 — 每日重大新聞精選">
+  <meta property="og:description" content="每天只讀三則，掌握全球脈動。精選台灣與國際重大焦點新聞。">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600;700;900&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-font-size="md">
+  <!-- 頂部細線工具列 -->
+  <header class="top-utility" role="banner">
+    <div class="container utility-inner">
+      <div class="utility-left">
+        <span class="edition-label" id="top-edition-status">每日 08:00 台北時間更新</span>
+        <span class="utility-sep" aria-hidden="true">·</span>
+        <span class="progress-text" id="reading-progress-text" aria-live="polite">今日已讀 0 / 3 則</span>
+      </div>
+      <div class="utility-right">
+        <button type="button" class="utility-btn" id="btn-bookmarks" aria-label="查看收藏的新聞">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
+          <span>收藏</span>
+          <span class="count-badge" id="bookmark-count" hidden>0</span>
+        </button>
+        <button type="button" class="utility-btn" id="btn-automation" aria-label="查看每日自動搜集設定">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 4 23 10 17 10"></polyline><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path></svg>
+          <span class="hide-xs">自動更新</span>
+        </button>
+        <div class="font-controls" role="group" aria-label="調整字體大小">
+          <button type="button" class="utility-btn icon-only" id="btn-font-dec" aria-label="縮小字體" title="縮小字體">A-</button>
+          <button type="button" class="utility-btn icon-only" id="btn-font-inc" aria-label="放大字體" title="放大字體">A+</button>
+        </div>
+        <button type="button" class="utility-btn icon-only" id="btn-theme-toggle" aria-label="切換深淺色主題" title="切換夜間閱讀">
+          <svg class="icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+          <svg class="icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 報頭 Masthead -->
+  <div class="masthead">
+    <div class="container">
+      <div class="masthead-rule-top"></div>
+      <div class="masthead-body">
+        <div class="masthead-side left">
+          <span class="masthead-kicker">TAIWAN &amp; WORLD</span>
+          <span class="masthead-meta" id="masthead-issue">第 003 期</span>
+        </div>
+        <div class="masthead-center">
+          <h1 class="site-title">三則</h1>
+          <p class="site-tagline">每日重大新聞精選 · 去蕪存菁，掌握關鍵脈動</p>
+        </div>
+        <div class="masthead-side right">
+          <span class="masthead-kicker" id="masthead-weekday">WEDNESDAY</span>
+          <span class="masthead-meta" id="masthead-date">2026 年 12 月 23 日</span>
+        </div>
+      </div>
+      <div class="masthead-rule-bottom"></div>
+
+      <!-- 日期切換導覽列 -->
+      <nav class="edition-nav" aria-label="期數日期切換">
+        <div class="edition-tabs" id="edition-tabs" role="tablist"></div>
+        <div class="reading-meter" aria-hidden="true">
+          <div class="reading-meter-fill" id="reading-meter-fill" style="width: 0%"></div>
+        </div>
+      </nav>
+    </div>
+  </div>
+
+  <!-- 主內容：當日三則新聞 -->
+  <main class="container main-content" id="main-content">
+    <section class="edition-intro" aria-label="當期導讀">
+      <p class="intro-note" id="edition-summary">今日精選涵蓋太空軌道回收里程碑、俄烏耶誕停火前夕局勢與台灣普發一萬元時程。</p>
+      <span class="intro-readtime" id="edition-total-time">全文總計約 4 分鐘閱讀</span>
+    </section>
+
+    <section class="stories-grid" id="stories-container" aria-label="今日三則重大新聞">
+      <!-- 由 app.js 動態渲染 -->
+    </section>
+
+    <!-- 快捷鍵提示與底部按鈕 -->
+    <div class="edition-footer-bar">
+      <div class="keyboard-hints" aria-hidden="true">
+        <span>鍵盤捷徑：</span>
+        <kbd>1</kbd><kbd>2</kbd><kbd>3</kbd> 開啟報導
+        <span class="hint-sep">·</span>
+        <kbd>←</kbd><kbd>→</kbd> 切換日期
+        <span class="hint-sep">·</span>
+        <kbd>Esc</kbd> 關閉視窗
+      </div>
+      <div class="edition-jump">
+        <button type="button" class="text-btn" id="btn-prev-day">← 前一日</button>
+        <span class="hint-sep">|</span>
+        <button type="button" class="text-btn" id="btn-next-day">後一日 →</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- 頁尾 Colophon -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-title">三則 Daily Three</span>
+        <p class="footer-desc">本網站設計為每日自動彙整三則最重要台灣與國際新聞之繁體中文簡報。新聞來源標註於每則內文，供查證與延伸閱讀。</p>
+      </div>
+      <div class="footer-links">
+        <button type="button" class="footer-link-btn" id="footer-btn-automation">每日自動更新機制</button>
+        <button type="button" class="footer-link-btn" id="footer-btn-reset">重設閱讀紀錄</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 報導深度閱讀抽屜 / Modal -->
+  <div class="modal-overlay" id="reader-overlay" role="dialog" aria-modal="true" aria-labelledby="reader-title" hidden>
+    <div class="reader-sheet" id="reader-sheet">
+      <div class="reader-topbar">
+        <div class="reader-topbar-meta">
+          <span class="reader-num" id="reader-num">01</span>
+          <span class="reader-category" id="reader-category">科技太空</span>
+        </div>
+        <div class="reader-topbar-actions">
+          <button type="button" class="reader-icon-btn" id="reader-btn-bookmark" aria-label="收藏此報導" title="收藏此報導">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
+          </button>
+          <button type="button" class="reader-icon-btn" id="reader-btn-close" aria-label="關閉閱讀視窗" title="關閉 (Esc)">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          </button>
+        </div>
+      </div>
+
+      <article class="reader-body">
+        <div class="reader-header">
+          <h2 class="reader-title" id="reader-title"></h2>
+          <p class="reader-subtitle" id="reader-subtitle"></p>
+          <div class="reader-meta-row">
+            <span id="reader-date"></span>
+            <span aria-hidden="true">·</span>
+            <span id="reader-readtime"></span>
+            <span aria-hidden="true">·</span>
+            <span id="reader-region"></span>
+          </div>
+        </div>
+
+        <figure class="reader-figure" id="reader-figure">
+          <img id="reader-image" src="" alt="" loading="lazy">
+          <figcaption id="reader-caption"></figcaption>
+        </figure>
+
+        <div class="reader-section takeaways-box">
+          <h3 class="section-label">三點速讀</h3>
+          <ul class="takeaways-list" id="reader-takeaways"></ul>
+        </div>
+
+        <div class="reader-prose" id="reader-prose"></div>
+
+        <div class="reader-section impact-box">
+          <h3 class="section-label">為什麼這則新聞重要</h3>
+          <p id="reader-impact"></p>
+        </div>
+
+        <div class="reader-section sources-box">
+          <h3 class="section-label">新聞來源與查證連結</h3>
+          <ul class="sources-list" id="reader-sources"></ul>
+        </div>
+      </article>
+
+      <div class="reader-bottombar">
+        <div class="reader-bottom-left">
+          <button type="button" class="primary-btn" id="reader-btn-mark-read">標記已讀</button>
+          <button type="button" class="secondary-btn" id="reader-btn-copy">複製摘要</button>
+        </div>
+        <div class="reader-bottom-nav">
+          <button type="button" class="text-btn" id="reader-btn-prev">← 上一則</button>
+          <button type="button" class="text-btn" id="reader-btn-next">下一則 →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 收藏清單側邊抽屜 -->
+  <div class="modal-overlay" id="bookmarks-overlay" role="dialog" aria-modal="true" aria-labelledby="bookmarks-title" hidden>
+    <div class="side-drawer">
+      <div class="drawer-header">
+        <h2 class="drawer-title" id="bookmarks-title">收藏的報導</h2>
+        <button type="button" class="reader-icon-btn" id="bookmarks-btn-close" aria-label="關閉收藏清單">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+      <div class="drawer-body" id="bookmarks-list"></div>
+    </div>
+  </div>
+
+  <!-- 每日自動搜集架構說明視窗 -->
+  <div class="modal-overlay" id="automation-overlay" role="dialog" aria-modal="true" aria-labelledby="automation-title" hidden>
+    <div class="side-drawer">
+      <div class="drawer-header">
+        <h2 class="drawer-title" id="automation-title">每日自動搜集架構</h2>
+        <button type="button" class="reader-icon-btn" id="automation-btn-close" aria-label="關閉視窗">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+      <div class="drawer-body automation-content">
+        <p class="drawer-lead">本專案內建完整的自動化搜集腳本與 GitHub Actions 排程，無需租用伺服器即可免費運作：</p>
+        <ol class="automation-steps">
+          <li>
+            <strong>抓取多元繁中新聞來源</strong>
+            <p>執行 <code>scripts/fetch_daily_news.py</code>（僅使用 Python 內建標準庫），自動抓取中央社 CNA、公視新聞、Google News 台灣／國際頭條等 RSS。</p>
+          </li>
+          <li>
+            <strong>去重、分類與權重評分</strong>
+            <p>自動比對標題相似度去除重複報導，並依時效性、來源權威性與分類多樣性（台灣／國際／科技財經）挑選出最重要的 3 則。</p>
+          </li>
+          <li>
+            <strong>AI 編輯摘要（選配）</strong>
+            <p>若在環境變數或 GitHub Secrets 設定 <code>GEMINI_API_KEY</code>，腳本會自動將三則報導整理成「三點速讀」與「為什麼重要」的繁體中文摘要。</p>
+          </li>
+          <li>
+            <strong>每日 08:00 自動更新網站</strong>
+            <p>內建 <code>.github/workflows/daily-update.yml</code>，每天 UTC 00:00（台北時間 08:00）自動更新 <code>data/news.json</code> 並提交至 GitHub Pages。</p>
+          </li>
+        </ol>
+        <div class="code-box">
+          <div class="code-box-label">本機立即測試更新指令</div>
+          <pre><code>python3 scripts/fetch_daily_news.py --dry-run</code></pre>
+        </div>
+        <p class="drawer-note">目前網站資料庫收錄 <strong>2026 年 12 月 21 日至 23 日</strong>的真實整理新聞（共 3 期、9 則）。</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 輕量提示 Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="data/seed_fallback.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+name: 每日更新與部署三則新聞
+
+on:
+  schedule:
+    # 每天 UTC 00:00（台灣時間早上 08:00）自動執行
+    - cron: "0 0 * * *"
+  workflow_dispatch: # 支援手動一鍵觸發
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  update-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: 檢出專案程式碼
+        uses: actions/checkout@v4
+
+      - name: 設定 Python 環境
+        if: github.event_name != 'push'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 抓取並整理今日三則重大新聞
+        if: github.event_name != 'push'
+        env:
+          # 選配：在 GitHub Repo Settings -> Secrets 新增 GEMINI_API_KEY 即可啟用 AI 編輯摘要
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 scripts/fetch_daily_news.py
+
+      - name: 提交更新後的新聞資料庫
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "daily-three-bot"
+          git config user.email "bot@users.noreply.github.com"
+          if git diff --quiet data/news.json data/seed_fallback.js; then
+            echo "今日無新變更。"
+          else
+            git add data/news.json data/seed_fallback.js
+            git commit -m "chore: 更新 $(TZ=Asia/Taipei date +%Y-%m-%d) 三則重大新聞"
+            git push
+          fi
+
+      - name: 準備靜態網站檔案
+        run: |
+          rm -rf _site
+          mkdir -p _site
+          cp index.html styles.css app.js _site/
+          cp -r assets data _site/
+
+      - name: 上傳 GitHub Pages 產物
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: 部署至 GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
