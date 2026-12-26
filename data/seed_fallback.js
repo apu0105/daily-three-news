@@ -1,6 +1,6 @@
 window.DAILY_THREE_DATA = {
   "siteName": "三則",
-  "updatedAt": "2026-12-26T21:26:11+08:00",
+  "updatedAt": "2026-12-26T21:46:53+08:00",
   "editions": [
     {
       "date": "2026-12-26",
@@ -10,11 +10,48 @@ window.DAILY_THREE_DATA = {
       "weekday": "SATURDAY",
       "weekdayZh": "星期六",
       "isToday": true,
-      "summary": "今日精選涵蓋 國際局勢、台灣焦點、財經政策 三大焦點新聞。",
+      "summary": "今日精選涵蓋 台灣焦點、國際局勢、財經政策 三大焦點新聞。",
       "stories": [
         {
           "id": "2026-12-26-01",
           "rank": "01",
+          "category": "台灣焦點",
+          "region": "台灣",
+          "readTime": "1 分鐘",
+          "plateKeyword": "台灣焦點",
+          "image": "",
+          "imageCaption": "",
+          "title": "民眾黨中評會決議除名 彰化議員張雪如：不提申覆",
+          "subtitle": "整理自 中央社 CNA · 12/26 18:07",
+          "excerpt": "遭台灣民眾黨中央評議委員會決議除名的彰化縣議員張雪如今天說，之前有人違反黨紀被停權，她卻被除名，雖不解黨中央決定，但尊重決議及黨制度，不提申覆，希望事件盡快落幕。",
+          "takeaways": [
+            "核心焦點：民眾黨中評會決議除名 彰化議員張雪如：不提申覆",
+            "查證來源：中央社 CNA、Yahoo新聞、udn（12/26 18:07 更新）",
+            "點擊下方原始連結可閱讀完整報導脈絡。"
+          ],
+          "body": [
+            "（中央社記者吳哲豪彰化26日電）遭台灣民眾黨中央評議委員會決議除名的彰化縣議員張雪如今天說，之前有人違反黨紀被停權，她卻被除名，雖不解黨中央決定，但尊重決議及黨制度，不提申覆，希望事件盡快落幕。",
+            "同事件延伸閱讀：開鍘！民眾黨彰化議員張雪如「跑票挺藍」中評會今除名（Yahoo新聞）；張雪如遭除名…彰化第四選區立委補選 民眾黨推「台灣第一筷」創辦人（udn）；跑票被民眾黨除名 張雪如：黨籍可改變 良知和行善初心不能（自由時報）。"
+          ],
+          "impact": "此則為當日 台灣焦點 領域受矚目的重要事件，由 中央社 CNA, Yahoo新聞, udn 同步關注報導。",
+          "sources": [
+            {
+              "name": "中央社 CNA",
+              "url": "https://www.cna.com.tw/news/aipl/202612260129.aspx"
+            },
+            {
+              "name": "Yahoo新聞",
+              "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPMnRodzVUQ1dqZXU4dVdtQWdGMDQ3UURLSFNWWU5GTUctSFBjYjd0NkkzM09OMkVuYTRDdnhNZXk4NU5uelBBZktxamZ3NXdqR2hESnlKYTFOd2JSNzlCTDBWQ1Q5VDZVTGIzeE9HVzhZSGVCNTZ4ckdtZi1kdUpLMU1DNGlGREVEdUs1cnEzMXZidDRsR2ozRy0zSmdsUWVyTlg2NGF5empJVWFra2hXNnU3SFRpeG9ZdzZaNEVMaG9HVUdJWGxyb3V2bnBzeWNLU0Y5ZlJOQ0w2WWtJeVdGMHVVSUliSGtURmdiYUpELXdFYnhKMm5UNkIyd1ptNGg5elhIUi1fdS1JR3BJajdMLVZrNy1HdEwwZXlRTkhKck9XMkxyTTl6c1cybk5UVHpNV0pVVU1tT3RvUzVFekktWWFad05Ubmp2V0IxRTBoaU9fMTZ1LWJlZFZSeTNTVzQ?oc=5"
+            },
+            {
+              "name": "udn",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzbllXWWNTSVdUa0QxaU1pN0F6RDFoV1c5TlNKRnVQN0xHMkFnNHdPY1JxTkhrM2VwcEV0Q18weXRqX0UxUHpaZjRfLWhzdWVCOHBB0gFYQVVfeXFMTjJCc0RwUTBJS0ktYjdITjBkVV9QTEVEbmk5ZXJjNmRmcWJFcWRmOWhSeDdJd2c2UnhDd3BRT3BZTVFEVWV3dVJjTV85VHpoWHNTY29XZzlNcg?oc=5"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-26-02",
+          "rank": "02",
           "category": "國際局勢",
           "region": "國際",
           "readTime": "1 分鐘",
@@ -38,35 +75,6 @@ window.DAILY_THREE_DATA = {
             {
               "name": "中央社 CNA",
               "url": "https://www.cna.com.tw/news/aopl/202612260136.aspx"
-            }
-          ]
-        },
-        {
-          "id": "2026-12-26-02",
-          "rank": "02",
-          "category": "台灣焦點",
-          "region": "台灣",
-          "readTime": "1 分鐘",
-          "plateKeyword": "台灣焦點",
-          "image": "",
-          "imageCaption": "",
-          "title": "民眾黨中評會決議除名 彰化議員張雪如：不提申覆",
-          "subtitle": "整理自 中央社 CNA · 12/26 18:07",
-          "excerpt": "遭台灣民眾黨中央評議委員會決議除名的彰化縣議員張雪如今天說，之前有人違反黨紀被停權，她卻被除名，雖不解黨中央決定，但尊重決議及黨制度，不提申覆，希望事件盡快落幕。",
-          "takeaways": [
-            "核心焦點：民眾黨中評會決議除名 彰化議員張雪如：不提申覆",
-            "查證來源：中央社 CNA（12/26 18:07 更新）",
-            "點擊下方原始連結可閱讀完整報導脈絡。"
-          ],
-          "body": [
-            "（中央社記者吳哲豪彰化26日電）遭台灣民眾黨中央評議委員會決議除名的彰化縣議員張雪如今天說，之前有人違反黨紀被停權，她卻被除名，雖不解黨中央決定，但尊重決議及黨制度，不提申覆，希望事件盡快落幕。",
-            "完整報導與最新進度可透過下方 中央社 CNA 原始連結查證。"
-          ],
-          "impact": "此則為當日 台灣焦點 領域受矚目的重要事件，由 中央社 CNA 同步關注報導。",
-          "sources": [
-            {
-              "name": "中央社 CNA",
-              "url": "https://www.cna.com.tw/news/aipl/202612260129.aspx"
             }
           ]
         },
