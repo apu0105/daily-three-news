@@ -1,7 +1,114 @@
 {
   "siteName": "三則",
-  "updatedAt": "2026-12-27T08:20:53+08:00",
+  "updatedAt": "2026-12-28T08:24:49+08:00",
   "editions": [
+    {
+      "date": "2026-12-28",
+      "issue": "第 006 期",
+      "displayDate": "2026 年 12 月 28 日",
+      "shortDate": "12 / 28",
+      "weekday": "MONDAY",
+      "weekdayZh": "星期一",
+      "isToday": true,
+      "summary": "今日精選涵蓋 國際局勢、台灣焦點、財經政策 三大焦點新聞。",
+      "stories": [
+        {
+          "id": "2026-12-28-01",
+          "rank": "01",
+          "category": "國際局勢",
+          "region": "國際",
+          "readTime": "1 分鐘",
+          "plateKeyword": "國際局勢",
+          "image": "",
+          "imageCaption": "",
+          "title": "川普改口拒簽晶片管制法案 稱傷美中關係與美農民",
+          "subtitle": "整理自 中央社 CNA · 12/28 06:12",
+          "excerpt": "美國總統川普今天在社群媒體貼出長文，改口說他不會簽署晶片管制法案。川普說這項法案沒必要，卻會損害美中關係，且這項法案會對美國農民帶來空前傷害。",
+          "takeaways": [
+            "美國總統川普今天在社群媒體貼出長文，改口說他不會簽署晶片管制法案。",
+            "川普說這項法案沒必要，卻會損害美中關係，且這項法案會對美國農民帶來空前傷害。",
+            "查證來源：中央社 CNA（12/28 06:12 更新）"
+          ],
+          "body": [
+            "（中央社華盛頓27日綜合外電報導）美國總統川普今天在社群媒體貼出長文，改口說他不會簽署晶片管制法案。川普說這項法案沒必要，卻會損害美中關係，且這項法案會對美國農民帶來空前傷害。",
+            "完整報導與最新進度可透過下方 中央社 CNA 原始連結查證。"
+          ],
+          "impact": "此則為當日 國際局勢 領域受矚目的重要事件，由 中央社 CNA 同步關注報導。",
+          "sources": [
+            {
+              "name": "中央社 CNA",
+              "url": "https://www.cna.com.tw/news/aopl/202612280009.aspx"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-28-02",
+          "rank": "02",
+          "category": "台灣焦點",
+          "region": "台灣",
+          "readTime": "1 分鐘",
+          "plateKeyword": "台灣焦點",
+          "image": "",
+          "imageCaption": "",
+          "title": "行憲連假收假日湧北返車潮 國道部分路段壅塞",
+          "subtitle": "整理自 中央社 CNA · 12/27 18:21",
+          "excerpt": "今天是行憲紀念日連假收假日，中午過後國道陸續湧現北返車潮，包含國3高原至大溪等路段，時速都不到40公里。",
+          "takeaways": [
+            "核心焦點：行憲連假收假日湧北返車潮 國道部分路段壅塞",
+            "查證來源：中央社 CNA、Yahoo新聞、東森新聞（12/27 18:21 更新）",
+            "點擊下方原始連結可閱讀完整報導脈絡。"
+          ],
+          "body": [
+            "（中央社記者余曉涵台北27日電）今天是行憲紀念日連假收假日，中午過後國道陸續湧現北返車潮，包含國3高原至大溪等路段，時速都不到40公里。",
+            "同事件延伸閱讀：行憲紀念日連假收假日 國道北返車潮湧現 部分路段壅塞（Yahoo新聞）；塞到紫爆！國5宜蘭-頭城車速剩15公里 11大地雷路段曝光（東森新聞）；收假北返車潮來了 國道11大地雷路段曝（三立新聞）。"
+          ],
+          "impact": "此則為當日 台灣焦點 領域受矚目的重要事件，由 中央社 CNA, Yahoo新聞, 東森新聞 同步關注報導。",
+          "sources": [
+            {
+              "name": "中央社 CNA",
+              "url": "https://www.cna.com.tw/news/ahel/202612270147.aspx"
+            },
+            {
+              "name": "Yahoo新聞",
+              "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxQY2dBNTVuYjdZTmtzLVluOTJTTVJUckdESlJrV0s1ZXc2MmsyejZsdWw0NHVmTndQa1g3LTRNdnJ2eVVNX2pNc19VLXR5LXhRX3RpY1FXQjNvcEVLYXQ1Z045MGJMbzZKcmRCMzJHV0lMVkpwRC1jcnV5ekR4dm40bjlfMWdIanFJS1hSaVJnQjNMc1Zsbi1yYS1UY2xHQTFPUDlFRUQwaGFHSTdtVUR4OWdUdFhyMG5OanRsOGJSNS0zMVZvVTFCUFBwQm9KRG5Ud2FJM3B0eEVfUldGYWMwODg1aGhBYl9JbW9YZmVraEJfU1lVMVloOGdNamhxamxjMUhMSmZHM3N1em80eU1QdXFiM3ZxMkh4ZmVpaVNzT1dLbmJ5eUZJVmw3Nzk1LUo4WHo3dUhreFNRQksyMVh4RjJGZnVFY3V0UTJrb2htbDBMek9oWWtyNnh1VFZvUHJSWEptdS11c3pEcVJ1d1pmcXVMR1hoMUgyTGx1NDd6aE9pVktHNWRlZnY1c3UyZXpNMWYtNlo3SG4tWDdfZWk4SERUbXE3cjZSbC1LTzZ2VFhJUQ?oc=5"
+            },
+            {
+              "name": "東森新聞",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94Z0NlbUZBR2tiNHE3UF9OQ1JuYU1OWWdDVktSNFpfVWYzM2hIWXNWdXZfSFUwNjNkZ2hVRFBjUmxsVzRDcFU2MS1mTjhHR3lLODNiTA?oc=5"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-28-03",
+          "rank": "03",
+          "category": "財經政策",
+          "region": "台灣 · 全球",
+          "readTime": "1 分鐘",
+          "plateKeyword": "財經政策",
+          "image": "",
+          "imageCaption": "",
+          "title": "美股多收高台指期夜盤跌 投顧：晶片管制添變數",
+          "subtitle": "整理自 中央社 CNA · 12/27 10:14",
+          "excerpt": "美股24日主要指數多數收高，費城半導體指數下跌0.9%，台指期夜盤下跌299點。投顧表示，年底關注集團與法人作帳，除輝達相關事件及利率走向外，晶片出口管制為市場重要變數。",
+          "takeaways": [
+            "美股24日主要指數多數收高，費城半導體指數下跌0.9%，台指期夜盤下跌299點。",
+            "投顧表示，年底關注集團與法人作帳，除輝達相關事件及利率走向外，晶片出口管制為市場重要變數。",
+            "查證來源：中央社 CNA（12/27 10:14 更新）"
+          ],
+          "body": [
+            "（中央社記者何秀玲台北27日電）美股24日主要指數多數收高，費城半導體指數下跌0.9%，台指期夜盤下跌299點。投顧表示，年底關注集團與法人作帳，除輝達相關事件及利率走向外，晶片出口管制為市場重要變數。",
+            "完整報導與最新進度可透過下方 中央社 CNA 原始連結查證。"
+          ],
+          "impact": "此則為當日 財經政策 領域受矚目的重要事件，由 中央社 CNA 同步關注報導。",
+          "sources": [
+            {
+              "name": "中央社 CNA",
+              "url": "https://www.cna.com.tw/news/afe/202612270030.aspx"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-27",
       "issue": "第 005 期",
@@ -9,7 +116,7 @@
       "shortDate": "12 / 27",
       "weekday": "SUNDAY",
       "weekdayZh": "星期日",
-      "isToday": true,
+      "isToday": false,
       "summary": "今日精選涵蓋 國際局勢、台灣焦點、財經政策 三大焦點新聞。",
       "stories": [
         {
