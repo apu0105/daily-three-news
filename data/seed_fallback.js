@@ -1,7 +1,114 @@
 window.DAILY_THREE_DATA = {
   "siteName": "三則",
-  "updatedAt": "2026-12-29T08:43:51+08:00",
+  "updatedAt": "2026-12-30T08:24:40+08:00",
   "editions": [
+    {
+      "date": "2026-12-30",
+      "issue": "第 008 期",
+      "displayDate": "2026 年 12 月 30 日",
+      "shortDate": "12 / 30",
+      "weekday": "WEDNESDAY",
+      "weekdayZh": "星期三",
+      "isToday": true,
+      "summary": "今日精選涵蓋 國際局勢、財經政策、科技焦點 三大焦點新聞。",
+      "stories": [
+        {
+          "id": "2026-12-30-01",
+          "rank": "01",
+          "category": "國際局勢",
+          "region": "國際",
+          "readTime": "1 分鐘",
+          "plateKeyword": "國際局勢",
+          "image": "",
+          "imageCaption": "",
+          "title": "美軍空襲古巴哈瓦那港 衛星影像曝至少兩棟建築物被毀",
+          "subtitle": "整理自 中央社 CNA · 12/29 20:59",
+          "excerpt": "法新社今天分析「星球實驗室公司」（Planet Labs）的衛星影像發現，美軍空襲古巴後，古巴首都哈瓦那的港口至少有兩棟建築物局部或完全被摧毀，另有其他建築受損。",
+          "takeaways": [
+            "核心焦點：美軍空襲古巴哈瓦那港 衛星影像曝至少兩棟建築物被毀",
+            "查證來源：中央社 CNA、UDN、自由時報（12/29 20:59 更新）",
+            "點擊下方原始連結可閱讀完整報導脈絡。"
+          ],
+          "body": [
+            "（中央社巴黎29日綜合外電報導）法新社今天分析「星球實驗室公司」（Planet Labs）的衛星影像發現，美軍空襲古巴後，古巴首都哈瓦那的港口至少有兩棟建築物局部或完全被摧毀，另有其他建築受損。",
+            "同事件延伸閱讀：美軍空襲古巴哈瓦那港「衛星影像曝光」 至少2棟建築物化為瓦礫| 美國攻打古巴（UDN）；川普打古巴台灣為何不安？紐時：恐讓北京對美軍協防少了顧忌| 美國攻打古巴（UDN）；魯比歐操盤美軍夜襲哈瓦那！遭批「算舊帳」 恐牽動2028大選（自由時報）。"
+          ],
+          "impact": "此則為當日 國際局勢 領域受矚目的重要事件，由 中央社 CNA, UDN, 自由時報 同步關注報導。",
+          "sources": [
+            {
+              "name": "中央社 CNA",
+              "url": "https://www.cna.com.tw/news/aopl/202612290316.aspx"
+            },
+            {
+              "name": "UDN",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KMTNsY2VBMnUwcFloQ1ZkOUFrdDFLc0FrMmlSeERYZVZvaUc2WkhDZ1FybUhGWTZNNkU3Mzd5cWgyQ1MwcW9FTXp3eHpTOHdhbGY4?oc=5"
+            },
+            {
+              "name": "自由時報",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mU2VpSzhkZEZQYVl0T1JDM3Z4YU9EbUdVdk9xQmd6ZTAzRG1RMlo4eTRKVFZ2TlB3NkVRZHZCd2FJU05UM3hsNnVNQUc2Y2U3dDNMMXFDUTdkZ0hibzUwN2NXTG1Hd9IBa0FVX3lxTE00cnQ1SVpETTk2UlFVa21uNGlGWlhvNWdyd3ZJUXM2cDd4ckMzTFFqaXRidzhzLWYtdWZOTDNiRE5PcGtERUtLU041MUh5clllYkFFTUx6bFBsaGZWRUozbkhuUjN4X1I1NFpn?oc=5"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-30-02",
+          "rank": "02",
+          "category": "財經政策",
+          "region": "台灣 · 全球",
+          "readTime": "1 分鐘",
+          "plateKeyword": "財經政策",
+          "image": "",
+          "imageCaption": "",
+          "title": "聯準會公布會議紀要前夕 美債殖利率攀升美股收低",
+          "subtitle": "整理自 中央社 CNA · 12/30 06:09",
+          "excerpt": "美國聯準會（Fed）預計台北時間31日凌晨3時公布12月會議紀要前夕，美國空襲古巴引發外界擔心美國高額軍事支出和債務問題，美國公債殖利率攀升，美股主要指數今天收黑。",
+          "takeaways": [
+            "核心焦點：聯準會公布會議紀要前夕 美債殖利率攀升美股收低",
+            "查證來源：中央社 CNA（12/30 06:09 更新）",
+            "點擊下方原始連結可閱讀完整報導脈絡。"
+          ],
+          "body": [
+            "（中央社紐約29日綜合外電報導）美國聯準會（Fed）預計台北時間31日凌晨3時公布12月會議紀要前夕，美國空襲古巴引發外界擔心美國高額軍事支出和債務問題，美國公債殖利率攀升，美股主要指數今天收黑。",
+            "完整報導與最新進度可透過下方 中央社 CNA 原始連結查證。"
+          ],
+          "impact": "此則為當日 財經政策 領域受矚目的重要事件，由 中央社 CNA 同步關注報導。",
+          "sources": [
+            {
+              "name": "中央社 CNA",
+              "url": "https://www.cna.com.tw/news/afe/202612300013.aspx"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-30-03",
+          "rank": "03",
+          "category": "科技焦點",
+          "region": "全球科技",
+          "readTime": "1 分鐘",
+          "plateKeyword": "科技焦點",
+          "image": "",
+          "imageCaption": "",
+          "title": "國際太空站更換冷卻泵 2太空人成功完成任務[影]",
+          "subtitle": "整理自 中央社 CNA · 12/30 04:02",
+          "excerpt": "美國國家航空暨太空總署（NASA）表示，兩名執行太空漫步的太空人今天成功完成國際太空站（International Space Station）新冷卻泵的安裝作業。",
+          "takeaways": [
+            "核心焦點：國際太空站更換冷卻泵 2太空人成功完成任務[影]",
+            "查證來源：中央社 CNA（12/30 04:02 更新）",
+            "點擊下方原始連結可閱讀完整報導脈絡。"
+          ],
+          "body": [
+            "（中央社華盛頓29日綜合外電報導）美國國家航空暨太空總署（NASA）表示，兩名執行太空漫步的太空人今天成功完成國際太空站（International Space Station）新冷卻泵的安裝作業。",
+            "完整報導與最新進度可透過下方 中央社 CNA 原始連結查證。"
+          ],
+          "impact": "此則為當日 科技焦點 領域受矚目的重要事件，由 中央社 CNA 同步關注報導。",
+          "sources": [
+            {
+              "name": "中央社 CNA",
+              "url": "https://www.cna.com.tw/news/ait/202612300009.aspx"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-29",
       "issue": "第 007 期",
@@ -9,7 +116,7 @@ window.DAILY_THREE_DATA = {
       "shortDate": "12 / 29",
       "weekday": "TUESDAY",
       "weekdayZh": "星期二",
-      "isToday": true,
+      "isToday": false,
       "summary": "今日精選涵蓋 國際局勢、財經政策、台灣焦點 三大焦點新聞。",
       "stories": [
         {
