@@ -1,7 +1,114 @@
 window.DAILY_THREE_DATA = {
   "siteName": "三則",
-  "updatedAt": "2026-12-30T08:24:40+08:00",
+  "updatedAt": "2026-12-31T08:25:19+08:00",
   "editions": [
+    {
+      "date": "2026-12-31",
+      "issue": "第 009 期",
+      "displayDate": "2026 年 12 月 31 日",
+      "shortDate": "12 / 31",
+      "weekday": "THURSDAY",
+      "weekdayZh": "星期四",
+      "isToday": true,
+      "summary": "今日精選涵蓋 台灣焦點、國際局勢、財經政策 三大焦點新聞。",
+      "stories": [
+        {
+          "id": "2026-12-31-01",
+          "rank": "01",
+          "category": "台灣焦點",
+          "region": "台灣",
+          "readTime": "1 分鐘",
+          "plateKeyword": "台灣焦點",
+          "image": "",
+          "imageCaption": "",
+          "title": "川普簽署豪豬法案 加速對台軍售流程",
+          "subtitle": "整理自 中央社 CNA · 12/31 05:52",
+          "excerpt": "白宮今天聲明指出，總統川普已簽署加速對台軍售的「豪豬法案」，台灣未來相關軍售將享有北約+成員的待遇，簡化同意與認證流程。",
+          "takeaways": [
+            "核心焦點：川普簽署豪豬法案 加速對台軍售流程",
+            "查證來源：中央社 CNA、自由時報、經濟日報（12/31 05:52 更新）",
+            "點擊下方原始連結可閱讀完整報導脈絡。"
+          ],
+          "body": [
+            "（中央社記者廖漢原華盛頓30日專電）白宮今天聲明指出，總統川普已簽署加速對台軍售的「豪豬法案」，台灣未來相關軍售將享有北約+成員的待遇，簡化同意與認證流程。",
+            "同事件延伸閱讀：川普簽署豪豬法案 加速對台軍售流程（自由時報）；川普簽了！豪豬法案加速對台軍售 外媒指武器未必更快到手（經濟日報）；對台軍售不用等那麼久了！川普簽署豪豬法案 審查期限縮至15天「待遇比照日韓」（Yahoo新聞）。"
+          ],
+          "impact": "此則為當日 台灣焦點 領域受矚目的重要事件，由 中央社 CNA, 自由時報, 經濟日報 同步關注報導。",
+          "sources": [
+            {
+              "name": "中央社 CNA",
+              "url": "https://www.cna.com.tw/news/aipl/202612310016.aspx"
+            },
+            {
+              "name": "自由時報",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94eWlwN29ySzBiakZBVktBak45enF2TkxhX1djcEVDNnZaT21TZ3VBOFBfVHRxcHZqMUQyYkpuQlViY1BWbEVjdkVoaGtzalBvQV83QWZsa3VFWDFSVGxVSU5jMDE0UmUyWGfSAW9BVV95cUxQc3pnaU9pRFJtTlFuS1I2eG5LNVZVM0JGZFJsVUgwblEwNWwyQ0NKUkJrVzRieE5JeVlKb0szbkd4UWtzOHlkWkRaeUdHeC16N0liaGoyMUg3LVBRT2pleUJaZF8yZGVxeTlBYXhUd1E?oc=5"
+            },
+            {
+              "name": "經濟日報",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvNGpkZ3J3cnVMTDZ0b1lGcnVIaXJDT3NSVTdFRVNnTlFRVTZRVmxaUEFPZk1UcXZUN1JVMFVaNlFXaDdnbF9OWDJZZ0FZNkJpbTJsS0xpTXlUWUgxblJTMngwY3R4V1hBT3dabEJ2ZklTRmNf0gFfQVVfeXFMTlpTMk1oQll2QlpBNnpfbThMV0x6RE5Md1pVa01QQUdLbmNQZERfUXZPaTFWRGpUTVFncnNhSmVlWTNQQXpPdXFaN3dDUWJDcGMycG5nUTdMd2htZ2pwOGs?oc=5"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-31-02",
+          "rank": "02",
+          "category": "國際局勢",
+          "region": "國際",
+          "readTime": "1 分鐘",
+          "plateKeyword": "國際局勢",
+          "image": "",
+          "imageCaption": "",
+          "title": "紐時：SpaceX暗中用Anthropic AI訓練Grok",
+          "subtitle": "整理自 中央社 CNA · 12/31 01:32",
+          "excerpt": "紐約時報今天報導，太空探索科技公司（SpaceX）工程師暗中使用Anthropic的AI模型訓練聊天機器人Grok。在Anthropic提出抗議後，SpaceX上月切斷員工使用該模型的權限。",
+          "takeaways": [
+            "紐約時報今天報導，太空探索科技公司（SpaceX）工程師暗中使用Anthropic的AI模型訓練聊天機器人Grok。",
+            "在Anthropic提出抗議後，SpaceX上月切斷員工使用該模型的權限。",
+            "查證來源：中央社 CNA（12/31 01:32 更新）"
+          ],
+          "body": [
+            "（中央社舊金山30日綜合外電報導）紐約時報今天報導，太空探索科技公司（SpaceX）工程師暗中使用Anthropic的AI模型訓練聊天機器人Grok。在Anthropic提出抗議後，SpaceX上月切斷員工使用該模型的權限。",
+            "完整報導與最新進度可透過下方 中央社 CNA 原始連結查證。"
+          ],
+          "impact": "此則為當日 國際局勢 領域受矚目的重要事件，由 中央社 CNA 同步關注報導。",
+          "sources": [
+            {
+              "name": "中央社 CNA",
+              "url": "https://www.cna.com.tw/news/aopl/202612310005.aspx"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-31-03",
+          "rank": "03",
+          "category": "財經政策",
+          "region": "台灣 · 全球",
+          "readTime": "1 分鐘",
+          "plateKeyword": "財經政策",
+          "image": "",
+          "imageCaption": "",
+          "title": "AI晶片熱潮助攻 日韓股市封關2026全年漲逾20%",
+          "subtitle": "整理自 中央社 CNA · 12/30 18:40",
+          "excerpt": "今天是東京與首爾股市2026年封關日，在人工智慧（AI）熱潮帶動買氣，推升晶片類股股價的情況下，日本與韓國股市今年漲幅均超過20%。",
+          "takeaways": [
+            "核心焦點：AI晶片熱潮助攻 日韓股市封關2026全年漲逾20%",
+            "查證來源：中央社 CNA（12/30 18:40 更新）",
+            "點擊下方原始連結可閱讀完整報導脈絡。"
+          ],
+          "body": [
+            "（中央社東京30日綜合外電報導）今天是東京與首爾股市2026年封關日，在人工智慧（AI）熱潮帶動買氣，推升晶片類股股價的情況下，日本與韓國股市今年漲幅均超過20%。",
+            "完整報導與最新進度可透過下方 中央社 CNA 原始連結查證。"
+          ],
+          "impact": "此則為當日 財經政策 領域受矚目的重要事件，由 中央社 CNA 同步關注報導。",
+          "sources": [
+            {
+              "name": "中央社 CNA",
+              "url": "https://www.cna.com.tw/news/afe/202612300271.aspx"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-30",
       "issue": "第 008 期",
@@ -9,7 +116,7 @@ window.DAILY_THREE_DATA = {
       "shortDate": "12 / 30",
       "weekday": "WEDNESDAY",
       "weekdayZh": "星期三",
-      "isToday": true,
+      "isToday": false,
       "summary": "今日精選涵蓋 國際局勢、財經政策、科技焦點 三大焦點新聞。",
       "stories": [
         {
